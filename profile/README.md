@@ -13,7 +13,7 @@ afair is a memory vault for AI assistants. Connect it once, and the tools you
 already use (Claude, ChatGPT, your coding agent, whatever you pick up next)
 remember what matters to you: across sessions, across tools, across years.
 
-Hosted in Europe, owned by you, with nothing to run. Or self-host it, because
+Hosted in Germany, owned by you, with nothing to run. Or self-host it, because
 afair is open source.
 
 <div align="center">

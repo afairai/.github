@@ -4,7 +4,7 @@
     <img alt="afair" src="https://afair.ai/logo/afair-elephant.png" width="120" />
   </picture>
   <h1>afair</h1>
-  <p><em>Your memory across every AI you use.</em></p>
+  <p><em>The memory that keeps itself current, across every AI you use.</em></p>
 </div>
 
 ---
